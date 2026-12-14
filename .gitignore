@@ -1,0 +1,6 @@
+task/
+*.zip
+data_traps.md
+out_*.csv
+__pycache__/
+.pytest_cache/

@@ -1,0 +1,11 @@
+[project]
+name = "axion"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = ["anthropic>=2.20", "openpyxl>=3.1"]
+
+[dependency-groups]
+dev = ["pytest", "inline-snapshot"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
