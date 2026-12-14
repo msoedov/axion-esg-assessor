@@ -74,6 +74,8 @@ The columns are:
 | `confidence` | A number from 0 to 1. |
 | `reason` | A short explanation of the decision. |
 
+The file `colvea_results.csv` is the output for the 10 Colvea objectives. The model was `gpt-6-luna` through the Codex CLI, with the Jev check.
+
 ## 5. How the program works
 
 ### 5.1 Read the documents
